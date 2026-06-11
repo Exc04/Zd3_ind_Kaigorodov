@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|c:\\users\\exc\\desktop\\zd3_ind_kai\\zd3_ind\\sportcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|solutionrelative:sportcar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|solutionrelative:car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|c:\\users\\exc\\desktop\\zd3_ind_kai\\zd3_ind\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{76304343-5D0E-41B3-AA90-371DC5F4ED4C}|Zd3_ind.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C9D182F-EFF4-4D08-8E64-18ABB4D3103F}|..\\Zd3_Test\\Zd3_Test.csproj|c:\\users\\exc\\desktop\\zd3_ind_kai\\zd3_test\\cartests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-10T15:30:01.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\Car.cs",
+              "RelativeDocumentMoniker": "Car.cs",
+              "ToolTip": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\Car.cs",
+              "RelativeToolTip": "Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T04:21:17.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SportCar.cs",
+              "DocumentMoniker": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\SportCar.cs",
+              "RelativeDocumentMoniker": "SportCar.cs",
+              "ToolTip": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\SportCar.cs",
+              "RelativeToolTip": "SportCar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T15:29:52.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_ind\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAmwPIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T05:56:20.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarTests.cs",
+              "DocumentMoniker": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_Test\\CarTests.cs",
+              "RelativeDocumentMoniker": "..\\Zd3_Test\\CarTests.cs",
+              "ToolTip": "C:\\Users\\exc\\Desktop\\Zd3_ind_Kai\\Zd3_Test\\CarTests.cs",
+              "RelativeToolTip": "..\\Zd3_Test\\CarTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T14:57:34.172Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
